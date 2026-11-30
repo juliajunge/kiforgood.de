@@ -134,10 +134,25 @@ Haus des Stiftens
 mit Jana
 📅 Dienstag, 1. Dezember 2026 | 9:00–13:00 Uhr
 
+Haus des Stiftens
+[Microsoft 365 Copilot für Word, Excel & Co.](https://www.hausdesstiftens.org/webinar/microsoft-365-copilot-fuer-word-excel-und-co/)
+mit Dirk Weber
+📅 Dienstag, 1. Dezember 2026 | 11:00–12:00 Uhr | kostenlos
+
+Haus des Stiftens
+[Storytelling mit KI: Wirkung sichtbar machen](https://www.hausdesstiftens.org/webinar/storytelling-mit-ki-wirkung-sichtbar-machen/)
+mit Jana
+📅 Donnerstag, 3. Dezember 2026 | 11:00–12:00 Uhr | kostenlos
+
 Paritätische Akademie Süd
 [Prompting leicht gemacht – KI als Einsteiger*in verstehen und nutzen](https://akademiesued.org/angebot/prompting-leicht-gemacht-ki-als-einsteiger-in-verstehen-und-nutzen)
 mit Julia
 📅 Dienstag, 8. Dezember 2026 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[KI-Werkzeuge sicher nutzen – Schritt für Schritt](https://www.hausdesstiftens.org/webinar/ki-werkzeuge-sicher-nutzen/)
+mit Susanne
+📅 Dienstag, 8. Dezember 2026 | 11:00–12:00 Uhr | kostenlos
 
 Haus des Stiftens
 [Effizienter Posten: KI und Social Media](https://www.hausdesstiftens.org/online-workshop/effizienter-posten-ki-und-social-media-7/)
@@ -149,7 +164,61 @@ Haus des Stiftens
 mit Barbara Zeidler
 📅 Donnerstag, 10. Dezember 2026 | 9:00–12:30 Uhr
 
+Haus des Stiftens
+[Live-Challenge: Copilot Basic vs. Premium](https://www.hausdesstiftens.org/webinar/live-challenge-copilot-basic-vs-premium/)
+mit Susanne und Jana
+📅 Donnerstag, 10. Dezember 2026 | 11:00–12:00 Uhr | kostenlos
+
 Paritätische Akademie Süd
 [Prompting und Assistenzen – KI verstehen und nutzen für Fortgeschrittene](https://akademiesued.org/angebot/prompting-und-assistenzen-ki-verstehen-und-nutzen-fuer-fortgeschrittene)
 mit Julia
 📅 Dienstag, 15. Dezember 2026 | 9:00–13:00 Uhr
+
+## Januar 2027
+
+Haus des Stiftens
+[KI-Grundlagen für gemeinnützige Organisationen](https://www.hausdesstiftens.org/online-workshop/ki-grundlagen-fuer-gemeinnuetzige-organisationen/)
+mit Katharina Groß
+📅 Donnerstag, 14. Januar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[Webseiten erstellen mit KI: Ihre erste Startseite](https://www.hausdesstiftens.org/online-workshop/webseiten-erstellen-mit-ki-ihre-erste-startseite/)
+mit Barbara Weidmann
+📅 Montag, 18. Januar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[KI für Förderanträge sinnvoll einsetzen](https://www.hausdesstiftens.org/online-workshop/ki-fuer-foerderantraege-sinnvoll-einsetzen/)
+mit Christine Gediga
+📅 Dienstag, 19. Januar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[Bessere Prompts und kreative KI-Praxis für Ihre Organisation](https://www.hausdesstiftens.org/online-workshop/bessere-prompts-und-kreative-ki-praxis-fuer-ihre-organisation/)
+mit Katharina Groß
+📅 Donnerstag, 21. Januar 2027 | 9:00–13:00 Uhr
+
+Fairlinked
+[Fairlinked Communitytreffen – KI und Ethik](https://www.fairlinked.org/termine/26-01-fairlinked-communitytreffen-ki-und-ethik/)
+📅 Dienstag, 26. Januar 2027 | 13:00–14:00 Uhr | kostenlos
+
+Haus des Stiftens
+[Wissensmanagement mit KI erleichtern](https://www.hausdesstiftens.org/online-workshop/wissensmanagement-mit-ki-erleichtern/)
+mit Susanne
+📅 Donnerstag, 28. Januar 2027 | 9:00–13:00 Uhr
+
+## April 2027
+
+Fairlinked
+[Fairlinked Communitytreffen](https://www.fairlinked.org/termine/20-04-fairlinked-communitytreffen/)
+📅 Dienstag, 20. April 2027 | 13:00–14:00 Uhr | kostenlos
+
+## Juni 2027
+
+Fairlinked
+[Fairlinked Communitytreffen](https://www.fairlinked.org/termine/23-06-fairlinked-communitytreffen/)
+📅 Mittwoch, 23. Juni 2027 | 13:00–14:00 Uhr | kostenlos
+
+## September 2027
+
+Fairlinked
+[Fairlinked Communitytreffen](https://www.fairlinked.org/termine/29-09-fairlinked-communitytreffen/)
+📅 Mittwoch, 29. September 2027 | 13:00–14:00 Uhr | kostenlos
