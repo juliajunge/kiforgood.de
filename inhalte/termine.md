@@ -134,6 +134,11 @@ Haus des Stiftens
 mit Jana
 📅 Dienstag, 1. Dezember 2026 | 9:00–13:00 Uhr
 
+Haus des Stiftens
+[KI-Werkzeuge sicher nutzen – Schritt für Schritt](https://www.hausdesstiftens.org/webinar/ki-werkzeuge-sicher-nutzen/)
+mit Susanne
+📅 Dienstag, 8. Dezember 2026 | 11:00–12:00 Uhr | kostenlos
+
 Paritätische Akademie Süd
 [Prompting leicht gemacht – KI als Einsteiger*in verstehen und nutzen](https://akademiesued.org/angebot/prompting-leicht-gemacht-ki-als-einsteiger-in-verstehen-und-nutzen)
 mit Julia
@@ -150,6 +155,95 @@ mit Barbara Zeidler
 📅 Donnerstag, 10. Dezember 2026 | 9:00–12:30 Uhr
 
 Paritätische Akademie Süd
+[KI im sozialen Bereich: Einstieg, Anwendung & Ausprobieren für Einsteiger*innen](https://akademiesued.org/angebot/ki-im-sozialen-bereich-einstieg-anwendung-and-ausprobieren-fuer-einsteiger-innen)
+mit Martina Kohrn
+📅 Montag, 14. Dezember 2026 | 9:00–13:00 Uhr | Anmeldeschluss: 9. Dezember
+
+Paritätische Akademie Süd
 [Prompting und Assistenzen – KI verstehen und nutzen für Fortgeschrittene](https://akademiesued.org/angebot/prompting-und-assistenzen-ki-verstehen-und-nutzen-fuer-fortgeschrittene)
 mit Julia
 📅 Dienstag, 15. Dezember 2026 | 9:00–13:00 Uhr
+
+## Januar 2027
+
+Haus des Stiftens
+[KI-Grundlagen für gemeinnützige Organisationen](https://www.hausdesstiftens.org/online-workshop/ki-grundlagen-fuer-gemeinnuetzige-organisationen/)
+mit Katharina Groß
+📅 Donnerstag, 14. Januar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[Webseiten erstellen mit KI: Ihre erste Startseite](https://www.hausdesstiftens.org/online-workshop/webseiten-erstellen-mit-ki-ihre-erste-startseite/)
+mit Barbara Weidmann
+📅 Montag, 18. Januar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[KI für Förderanträge sinnvoll einsetzen](https://www.hausdesstiftens.org/online-workshop/ki-fuer-foerderantraege-sinnvoll-einsetzen/)
+mit Christine Gediga
+📅 Dienstag, 19. Januar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[Bessere Prompts und kreative KI-Praxis für Ihre Organisation](https://www.hausdesstiftens.org/online-workshop/bessere-prompts-und-kreative-ki-praxis-fuer-ihre-organisation/)
+mit Katharina Groß
+📅 Donnerstag, 21. Januar 2027 | 9:00–13:00 Uhr
+
+Paritätische Akademie Süd
+[DigiSeminar: Trägerpflichten bei der Einführung von KI-Systemen](https://akademiesued.org/angebot/digi-seminar-traegerpflichten-bei-der-einfuehrung-von-ki-systemen)
+mit Meltem Yildirim
+📅 Dienstag, 26. Januar 2027 | 10:00–12:00 Uhr | Anmeldeschluss: 21. Januar
+
+Haus des Stiftens
+[Wissensmanagement mit KI erleichtern](https://www.hausdesstiftens.org/online-workshop/wissensmanagement-mit-ki-erleichtern/)
+mit Susanne
+📅 Donnerstag, 28. Januar 2027 | 9:00–13:00 Uhr
+
+## Februar 2027
+
+Haus des Stiftens
+[Effizienter Posten: KI und Social Media](https://www.hausdesstiftens.org/online-workshop/effizienter-posten-ki-und-social-media-3/)
+mit Lucas Söker
+📅 Mittwoch, 3. Februar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[KI-Workflows: Vom Einzelprompt zum Arbeitsablauf](https://www.hausdesstiftens.org/online-workshop/ki-workflows-vom-einzelprompt-zum-arbeitsablauf/)
+mit Jana
+📅 Donnerstag, 4. Februar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[MS Copilot – Smarter arbeiten mit KI](https://www.hausdesstiftens.org/online-workshop/ms-copilot-smarter-arbeiten-mit-ki/)
+mit Barbara Zeidler
+📅 Dienstag, 9. Februar 2027 | 9:00–12:30 Uhr
+
+Haus des Stiftens
+[Suchmaschinenoptimierung in Zeiten von KI](https://www.hausdesstiftens.org/online-workshop/suchmaschinenoptimierung-in-zeiten-von-ki-2/)
+mit Melisa M. Çiçek
+📅 Mittwoch, 10. Februar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[KI-Strategie und Tool-Entscheidungen für Ihre Organisation](https://www.hausdesstiftens.org/online-workshop/ki-strategie-und-tool-entscheidungen-fuer-ihre-organisation/)
+mit Jana
+📅 Donnerstag, 11. Februar 2027 | 9:00–13:00 Uhr
+
+Paritätische Akademie Süd
+[Zertifikatskurs: KI verstehen, gestalten und vermitteln in der Sozialwirtschaft](https://akademiesued.org/angebot/zertifikatskurs-ki-verstehen-gestalten-und-vermitteln-in-der-sozialwirtschaft)
+mit Julia
+📅 17. Februar bis 7. Juli 2027 | 9 Termine, Start 17. Februar 9:00–13:00 Uhr | Anmeldeschluss: 10. Februar
+
+Paritätische Akademie Süd
+[KI-Sichtbarkeit in der Sozialwirtschaft: Erfolgreiche GEO-Strategien](https://akademiesued.org/angebot/ki-sichtbarkeit-in-der-sozialwirtschaft-erfolgreiche-geo-strategien)
+mit Timo Strohmaier
+📅 18. und 25. Februar 2027 | jeweils 9:00–12:00 Uhr | Anmeldeschluss: 16. Februar
+
+Haus des Stiftens
+[KI-Leitlinien: klare Regeln für Ihre Organisation](https://www.hausdesstiftens.org/online-workshop/ki-leitlinien-klare-regeln-fuer-ihre-organisation/)
+mit Julia
+📅 Dienstag, 23. Februar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[Newsletter und Spendenmailings mit KI optimieren](https://www.hausdesstiftens.org/online-workshop/newsletter-und-spendenmailings-mit-ki-optimieren/)
+mit Melisa M. Çiçek
+📅 Mittwoch, 24. Februar 2027 | 9:00–13:00 Uhr
+
+Paritätische Akademie Süd
+[KI als Werkzeug im Qualitätsmanagement](https://akademiesued.org/angebot/ki-als-werkzeug-im-qualitaetsmanagement)
+mit Paul Stolz
+📅 Freitag, 26. Februar 2027 | 9:00–12:00 Uhr | Anmeldeschluss: 23. Februar
