@@ -153,3 +153,47 @@ Paritätische Akademie Süd
 [Prompting und Assistenzen – KI verstehen und nutzen für Fortgeschrittene](https://akademiesued.org/angebot/prompting-und-assistenzen-ki-verstehen-und-nutzen-fuer-fortgeschrittene)
 mit Julia
 📅 Dienstag, 15. Dezember 2026 | 9:00–13:00 Uhr
+
+## Januar 2027
+
+Haus des Stiftens
+[KI-Grundlagen für gemeinnützige Organisationen](https://www.hausdesstiftens.org/online-workshop/ki-grundlagen-fuer-gemeinnuetzige-organisationen/)
+mit Katharina Groß
+📅 Donnerstag, 14. Januar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[Webseiten erstellen mit KI: Ihre erste Startseite](https://www.hausdesstiftens.org/online-workshop/webseiten-erstellen-mit-ki-ihre-erste-startseite/)
+mit Barbara Weidmann
+📅 Montag, 18. Januar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[KI für Förderanträge sinnvoll einsetzen](https://www.hausdesstiftens.org/online-workshop/ki-fuer-foerderantraege-sinnvoll-einsetzen/)
+mit Christine Gediga
+📅 Dienstag, 19. Januar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[Bessere Prompts und kreative KI-Praxis für Ihre Organisation](https://www.hausdesstiftens.org/online-workshop/bessere-prompts-und-kreative-ki-praxis-fuer-ihre-organisation/)
+mit Katharina Groß
+📅 Donnerstag, 21. Januar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[Wissensmanagement mit KI erleichtern](https://www.hausdesstiftens.org/online-workshop/wissensmanagement-mit-ki-erleichtern/)
+mit Susanne
+📅 Donnerstag, 28. Januar 2027 | 9:00–13:00 Uhr
+
+## Februar 2027
+
+Haus des Stiftens
+[KI-Workflows: Vom Einzelprompt zum Arbeitsablauf](https://www.hausdesstiftens.org/online-workshop/ki-workflows-vom-einzelprompt-zum-arbeitsablauf/)
+mit Jana
+📅 Donnerstag, 4. Februar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[KI-Strategie und Tool-Entscheidungen für Ihre Organisation](https://www.hausdesstiftens.org/online-workshop/ki-strategie-und-tool-entscheidungen-fuer-ihre-organisation/)
+mit Jana
+📅 Donnerstag, 11. Februar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[KI-Leitlinien: klare Regeln für Ihre Organisation](https://www.hausdesstiftens.org/online-workshop/ki-leitlinien-klare-regeln-fuer-ihre-organisation/)
+mit Julia
+📅 Dienstag, 23. Februar 2027 | 9:00–13:00 Uhr
