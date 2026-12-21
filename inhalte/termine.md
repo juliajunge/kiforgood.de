@@ -153,3 +153,74 @@ Paritätische Akademie Süd
 [Prompting und Assistenzen – KI verstehen und nutzen für Fortgeschrittene](https://akademiesued.org/angebot/prompting-und-assistenzen-ki-verstehen-und-nutzen-fuer-fortgeschrittene)
 mit Julia
 📅 Dienstag, 15. Dezember 2026 | 9:00–13:00 Uhr
+
+## Januar 2027
+
+Haus des Stiftens
+[KI-Grundlagen für gemeinnützige Organisationen](https://www.hausdesstiftens.org/online-workshop/ki-grundlagen-fuer-gemeinnuetzige-organisationen/)
+mit Katharina Groß
+📅 Donnerstag, 14. Januar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[Webseiten erstellen mit KI: Ihre erste Startseite](https://www.hausdesstiftens.org/online-workshop/webseiten-erstellen-mit-ki-ihre-erste-startseite/)
+mit Barbara Weidmann
+📅 Montag, 18. Januar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[KI für Förderanträge sinnvoll einsetzen](https://www.hausdesstiftens.org/online-workshop/ki-fuer-foerderantraege-sinnvoll-einsetzen/)
+mit Christine Gediga
+📅 Dienstag, 19. Januar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[Bessere Prompts und kreative KI-Praxis für Ihre Organisation](https://www.hausdesstiftens.org/online-workshop/bessere-prompts-und-kreative-ki-praxis-fuer-ihre-organisation/)
+mit Katharina Groß
+📅 Donnerstag, 21. Januar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[Wissensmanagement mit KI erleichtern](https://www.hausdesstiftens.org/online-workshop/wissensmanagement-mit-ki-erleichtern/)
+mit Susanne
+📅 Donnerstag, 28. Januar 2027 | 9:00–13:00 Uhr
+
+## Februar 2027
+
+Haus des Stiftens
+[Effizienter Posten: KI und Social Media](https://www.hausdesstiftens.org/online-workshop/effizienter-posten-ki-und-social-media-3/)
+mit Lucas Söker
+📅 Mittwoch, 3. Februar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[KI-Workflows: Vom Einzelprompt zum Arbeitsablauf](https://www.hausdesstiftens.org/online-workshop/ki-workflows-vom-einzelprompt-zum-arbeitsablauf/)
+mit Jana
+📅 Donnerstag, 4. Februar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[MS Copilot – Smarter arbeiten mit KI](https://www.hausdesstiftens.org/online-workshop/ms-copilot-smarter-arbeiten-mit-ki/)
+mit Barbara Zeidler
+📅 Dienstag, 9. Februar 2027 | 9:00–12:30 Uhr
+
+Haus des Stiftens
+[Suchmaschinenoptimierung in Zeiten von KI](https://www.hausdesstiftens.org/online-workshop/suchmaschinenoptimierung-in-zeiten-von-ki-2/)
+mit Melisa M. Çiçek
+📅 Mittwoch, 10. Februar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[KI-Strategie und Tool-Entscheidungen für Ihre Organisation](https://www.hausdesstiftens.org/online-workshop/ki-strategie-und-tool-entscheidungen-fuer-ihre-organisation/)
+mit Jana
+📅 Donnerstag, 11. Februar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[KI-Leitlinien: klare Regeln für Ihre Organisation](https://www.hausdesstiftens.org/online-workshop/ki-leitlinien-klare-regeln-fuer-ihre-organisation/)
+mit Julia
+📅 Dienstag, 23. Februar 2027 | 9:00–13:00 Uhr
+
+Haus des Stiftens
+[Newsletter und Spendenmailings mit KI optimieren](https://www.hausdesstiftens.org/online-workshop/newsletter-und-spendenmailings-mit-ki-optimieren/)
+mit Melisa M. Çiçek
+📅 Mittwoch, 24. Februar 2027 | 9:00–13:00 Uhr
+
+## April 2027
+
+Wandel gestalten
+[KI-Lernreise für NGOs: „Von Prompts zu Projekten“](https://www.juliajunge.de/ki-lernreise-klassik/)
+mit Julia
+📅 6. bis 27. April 2027 | 4 Termine, dienstags 10:00–12:00 Uhr
